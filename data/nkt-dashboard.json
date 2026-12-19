@@ -1,63 +1,52 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T12:33:38.606Z",
+  "generatedAt": "2026-12-19T21:30:02.538Z",
   "source": "Chess.com PubAPI",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
     "slug": "nashediyon-ki-toli-nkt",
-    "memberCount": 971,
+    "memberCount": 975,
     "dailyRating": 811,
     "url": "https://www.chess.com/club/nashediyon-ki-toli-nkt"
   },
   "freshness": {
     "memberRoster": "Chess.com may cache public endpoint responses for up to 12 hours.",
-    "playerStatsProcessed": 969,
-    "playerStatsFailed": 3,
-    "membersTotal": 972
+    "playerStatsProcessed": 970,
+    "playerStatsFailed": 5,
+    "membersTotal": 975
   },
   "recentMembers": [
     {
-      "username": "rishivijayan23",
-      "joined": 1797711655
+      "username": "maradey",
+      "joined": 1797741776
     },
     {
-      "username": "chinmoy1435",
-      "joined": 1797711600
+      "username": "lys_gracieux",
+      "joined": 1797738905
     },
     {
-      "username": "epicleaves",
-      "joined": 1797419919
+      "username": "dakshaw77",
+      "joined": 1797730898
     }
   ],
   "monthlyRace": {
     "month": "2026-12",
     "startedAt": "2026-12-01T02:40:19.022Z",
-    "eligibleCount": 553,
+    "eligibleCount": 554,
     "rows": [
       {
         "rank": 1,
         "username": "chrissroodrriggance",
-        "ratingChange": 511,
+        "ratingChange": 575,
         "formats": {
           "chess_rapid": 217,
           "chess_blitz": 252,
-          "chess_bullet": 42
+          "chess_bullet": 106
         },
-        "games": 5
+        "games": 18
       },
       {
         "rank": 2,
-        "username": "michaei-kaiser10bm",
-        "ratingChange": 496,
-        "formats": {
-          "chess_rapid": 44,
-          "chess_blitz": 37,
-          "chess_bullet": 415
-        },
-        "games": 6
-      },
-      {
-        "rank": 3,
         "username": "anurag7906443636",
         "ratingChange": 492,
         "formats": {
@@ -68,18 +57,18 @@
         "games": 0
       },
       {
-        "rank": 4,
+        "rank": 3,
         "username": "chess_kheloge_kya",
-        "ratingChange": 464,
+        "ratingChange": 460,
         "formats": {
           "chess_rapid": 0,
           "chess_blitz": 198,
-          "chess_bullet": 266
+          "chess_bullet": 262
         },
         "games": 37
       },
       {
-        "rank": 5,
+        "rank": 4,
         "username": "proboiiiiiiiii",
         "ratingChange": 412,
         "formats": {
@@ -90,40 +79,73 @@
         "games": 0
       },
       {
-        "rank": 6,
-        "username": "eyes_blue_so_oceanic",
-        "ratingChange": 366,
+        "rank": 5,
+        "username": "thelegendofchessisme",
+        "ratingChange": 375,
         "formats": {
-          "chess_rapid": 162,
-          "chess_blitz": 159,
-          "chess_bullet": 45
+          "chess_rapid": 44,
+          "chess_blitz": 162,
+          "chess_bullet": 169
         },
-        "games": 6
+        "games": 41
       },
       {
-        "rank": 7,
+        "rank": 6,
         "username": "18chiku28",
-        "ratingChange": 324,
+        "ratingChange": 371,
         "formats": {
           "chess_rapid": 64,
           "chess_blitz": -41,
-          "chess_bullet": 301
+          "chess_bullet": 348
         },
-        "games": 29
+        "games": 34
+      },
+      {
+        "rank": 7,
+        "username": "eyes_blue_so_oceanic",
+        "ratingChange": 356,
+        "formats": {
+          "chess_rapid": 160,
+          "chess_blitz": 159,
+          "chess_bullet": 37
+        },
+        "games": 4
       },
       {
         "rank": 8,
-        "username": "bendaouch-abderrahmane",
-        "ratingChange": 316,
+        "username": "gmshlokdesai123",
+        "ratingChange": 325,
         "formats": {
-          "chess_rapid": 58,
-          "chess_blitz": 154,
-          "chess_bullet": 104
+          "chess_rapid": 114,
+          "chess_blitz": 211,
+          "chess_bullet": 0
         },
         "games": 0
       },
       {
         "rank": 9,
+        "username": "bendaouch-abderrahmane",
+        "ratingChange": 320,
+        "formats": {
+          "chess_rapid": 58,
+          "chess_blitz": 149,
+          "chess_bullet": 113
+        },
+        "games": 8
+      },
+      {
+        "rank": 10,
+        "username": "tucker_the_tilter",
+        "ratingChange": 315,
+        "formats": {
+          "chess_rapid": 98,
+          "chess_blitz": 42,
+          "chess_bullet": 175
+        },
+        "games": 3
+      },
+      {
+        "rank": 11,
         "username": "gajalakshmii",
         "ratingChange": 310,
         "formats": {
@@ -134,73 +156,29 @@
         "games": 0
       },
       {
-        "rank": 10,
-        "username": "rishabh_bajpa1",
-        "ratingChange": 309,
+        "rank": 12,
+        "username": "shevinperer",
+        "ratingChange": 293,
         "formats": {
-          "chess_rapid": 40,
-          "chess_blitz": 42,
-          "chess_bullet": 227
-        },
-        "games": 4
-      },
-      {
-        "rank": 11,
-        "username": "tucker_the_tilter",
-        "ratingChange": 307,
-        "formats": {
-          "chess_rapid": 98,
-          "chess_blitz": 34,
-          "chess_bullet": 175
+          "chess_rapid": 93,
+          "chess_blitz": 112,
+          "chess_bullet": 88
         },
         "games": 1
       },
       {
-        "rank": 12,
-        "username": "sanjay-vishakan",
-        "ratingChange": 300,
-        "formats": {
-          "chess_rapid": 2,
-          "chess_blitz": -4,
-          "chess_bullet": 302
-        },
-        "games": 5
-      },
-      {
         "rank": 13,
-        "username": "shevinperer",
-        "ratingChange": 291,
+        "username": "jazzworld",
+        "ratingChange": 290,
         "formats": {
-          "chess_rapid": 91,
-          "chess_blitz": 112,
-          "chess_bullet": 88
+          "chess_rapid": 105,
+          "chess_blitz": 33,
+          "chess_bullet": 152
         },
-        "games": 2
+        "games": 11
       },
       {
         "rank": 14,
-        "username": "gmshlokdesai123",
-        "ratingChange": 289,
-        "formats": {
-          "chess_rapid": 114,
-          "chess_blitz": 175,
-          "chess_bullet": 0
-        },
-        "games": 10
-      },
-      {
-        "rank": 15,
-        "username": "thelegendofchessisme",
-        "ratingChange": 287,
-        "formats": {
-          "chess_rapid": 44,
-          "chess_blitz": 162,
-          "chess_bullet": 81
-        },
-        "games": 0
-      },
-      {
-        "rank": 16,
         "username": "divyansh_181818",
         "ratingChange": 287,
         "formats": {
@@ -208,21 +186,10 @@
           "chess_blitz": 0,
           "chess_bullet": 102
         },
-        "games": 13
-      },
-      {
-        "rank": 17,
-        "username": "nopro-gaming",
-        "ratingChange": 267,
-        "formats": {
-          "chess_rapid": 108,
-          "chess_blitz": 42,
-          "chess_bullet": 117
-        },
         "games": 0
       },
       {
-        "rank": 18,
+        "rank": 15,
         "username": "andrewsth3goat_3",
         "ratingChange": 265,
         "formats": {
@@ -233,39 +200,94 @@
         "games": 0
       },
       {
-        "rank": 19,
-        "username": "jazzworld",
-        "ratingChange": 264,
+        "rank": 16,
+        "username": "rishabh_bajpa1",
+        "ratingChange": 260,
         "formats": {
-          "chess_rapid": 105,
-          "chess_blitz": 33,
-          "chess_bullet": 126
+          "chess_rapid": 40,
+          "chess_blitz": 42,
+          "chess_bullet": 178
+        },
+        "games": 88
+      },
+      {
+        "rank": 17,
+        "username": "sanjay-vishakan",
+        "ratingChange": 259,
+        "formats": {
+          "chess_rapid": -32,
+          "chess_blitz": -4,
+          "chess_bullet": 295
+        },
+        "games": 13
+      },
+      {
+        "rank": 18,
+        "username": "nopro-gaming",
+        "ratingChange": 256,
+        "formats": {
+          "chess_rapid": 97,
+          "chess_blitz": 42,
+          "chess_bullet": 117
         },
         "games": 2
       },
       {
-        "rank": 20,
-        "username": "gm-anshh",
-        "ratingChange": 257,
+        "rank": 19,
+        "username": "hiyoulittle",
+        "ratingChange": 254,
         "formats": {
-          "chess_rapid": 87,
-          "chess_bullet": 170
+          "chess_rapid": 23,
+          "chess_blitz": 24,
+          "chess_bullet": 207
         },
-        "games": 4
+        "games": 28
+      },
+      {
+        "rank": 20,
+        "username": "tushkii02",
+        "ratingChange": 253,
+        "formats": {
+          "chess_rapid": 52,
+          "chess_blitz": -7,
+          "chess_bullet": 208
+        },
+        "games": 6
       },
       {
         "rank": 21,
         "username": "aryan_dandekar",
-        "ratingChange": 252,
+        "ratingChange": 251,
         "formats": {
           "chess_rapid": -39,
           "chess_blitz": 238,
-          "chess_bullet": 53
+          "chess_bullet": 52
         },
-        "games": 7
+        "games": 2
       },
       {
         "rank": 22,
+        "username": "sgt_claudionor",
+        "ratingChange": 248,
+        "formats": {
+          "chess_rapid": -1,
+          "chess_blitz": 249,
+          "chess_bullet": 0
+        },
+        "games": 9
+      },
+      {
+        "rank": 23,
+        "username": "gm-anshh",
+        "ratingChange": 241,
+        "formats": {
+          "chess_rapid": 71,
+          "chess_bullet": 170
+        },
+        "games": 2
+      },
+      {
+        "rank": 24,
         "username": "chess_with_shafi",
         "ratingChange": 240,
         "formats": {
@@ -276,81 +298,59 @@
         "games": 0
       },
       {
-        "rank": 23,
-        "username": "tsehayedimtsu",
-        "ratingChange": 234,
-        "formats": {
-          "chess_rapid": 50,
-          "chess_blitz": 85,
-          "chess_bullet": 99
-        },
-        "games": 65
-      },
-      {
-        "rank": 24,
-        "username": "hiyoulittle",
-        "ratingChange": 231,
-        "formats": {
-          "chess_rapid": 22,
-          "chess_blitz": 24,
-          "chess_bullet": 185
-        },
-        "games": 18
-      },
-      {
         "rank": 25,
-        "username": "natoybuiltdiff",
-        "ratingChange": 230,
+        "username": "jeetbhakat",
+        "ratingChange": 239,
         "formats": {
-          "chess_rapid": 64,
-          "chess_blitz": 65,
-          "chess_bullet": 101
+          "chess_rapid": 113,
+          "chess_blitz": 96,
+          "chess_bullet": 30
         },
-        "games": 0
+        "games": 9
       },
       {
         "rank": 26,
-        "username": "tushkii02",
-        "ratingChange": 223,
+        "username": "sagar6161011t",
+        "ratingChange": 237,
         "formats": {
-          "chess_rapid": 52,
-          "chess_blitz": -7,
-          "chess_bullet": 178
+          "chess_rapid": 94,
+          "chess_blitz": 1,
+          "chess_bullet": 142
         },
-        "games": 12
+        "games": 22
       },
       {
         "rank": 27,
-        "username": "jeetbhakat",
+        "username": "clown-9",
         "ratingChange": 220,
         "formats": {
-          "chess_rapid": 101,
-          "chess_blitz": 89,
-          "chess_bullet": 30
+          "chess_rapid": 66,
+          "chess_blitz": 11,
+          "chess_bullet": 143
         },
-        "games": 26
+        "games": 10
       },
       {
         "rank": 28,
-        "username": "lion_prince-redemption",
-        "ratingChange": 218,
+        "username": "vvv_xyz",
+        "ratingChange": 220,
         "formats": {
-          "chess_rapid": 127,
-          "chess_blitz": 108,
-          "chess_bullet": -17
+          "chess_rapid": -14,
+          "chess_blitz": 3,
+          "chess_bullet": 231
         },
-        "games": 0
+        "games": 140
       },
       {
         "rank": 29,
-        "username": "sebastianrocks2018",
-        "ratingChange": 217,
+        "username": "natoybuiltdiff",
+        "ratingChange": 214,
         "formats": {
-          "chess_rapid": 185,
-          "chess_blitz": 0,
-          "chess_bullet": 32
+          "chess_rapid": 64,
+          "chess_blitz": 65,
+          "chess_bullet": 85
         },
-        "games": 3
+        "games": 2
       },
       {
         "rank": 30,
@@ -365,17 +365,6 @@
       },
       {
         "rank": 31,
-        "username": "vvv_xyz",
-        "ratingChange": 208,
-        "formats": {
-          "chess_rapid": -14,
-          "chess_blitz": 3,
-          "chess_bullet": 219
-        },
-        "games": 87
-      },
-      {
-        "rank": 32,
         "username": "hardiv_tavreshah11-5-2011",
         "ratingChange": 202,
         "formats": {
@@ -383,32 +372,21 @@
           "chess_blitz": 12,
           "chess_bullet": 152
         },
-        "games": 12
+        "games": 0
+      },
+      {
+        "rank": 32,
+        "username": "dudeism_10",
+        "ratingChange": 199,
+        "formats": {
+          "chess_rapid": 54,
+          "chess_blitz": 15,
+          "chess_bullet": 130
+        },
+        "games": 26
       },
       {
         "rank": 33,
-        "username": "saul-maya",
-        "ratingChange": 196,
-        "formats": {
-          "chess_rapid": 16,
-          "chess_blitz": 0,
-          "chess_bullet": 180
-        },
-        "games": 0
-      },
-      {
-        "rank": 34,
-        "username": "clown-9",
-        "ratingChange": 190,
-        "formats": {
-          "chess_rapid": 66,
-          "chess_blitz": -19,
-          "chess_bullet": 143
-        },
-        "games": 0
-      },
-      {
-        "rank": 35,
         "username": "ittd9v",
         "ratingChange": 189,
         "formats": {
@@ -418,51 +396,40 @@
         "games": 0
       },
       {
-        "rank": 36,
-        "username": "soham17000",
+        "rank": 34,
+        "username": "asjathss",
         "ratingChange": 189,
         "formats": {
-          "chess_rapid": -11,
-          "chess_blitz": 109,
-          "chess_bullet": 91
+          "chess_rapid": 77,
+          "chess_blitz": 192,
+          "chess_bullet": -80
         },
-        "games": 16
+        "games": 4
       },
       {
-        "rank": 37,
-        "username": "krishnafuge",
-        "ratingChange": 185,
-        "formats": {
-          "chess_rapid": 33,
-          "chess_blitz": 0,
-          "chess_bullet": 152
-        },
-        "games": 0
-      },
-      {
-        "rank": 38,
-        "username": "sagar6161011t",
-        "ratingChange": 177,
-        "formats": {
-          "chess_rapid": 34,
-          "chess_blitz": 1,
-          "chess_bullet": 142
-        },
-        "games": 2
-      },
-      {
-        "rank": 39,
-        "username": "sohistata",
-        "ratingChange": 177,
+        "rank": 35,
+        "username": "korean-tempo",
+        "ratingChange": 182,
         "formats": {
           "chess_rapid": 39,
-          "chess_blitz": 126,
-          "chess_bullet": 12
+          "chess_blitz": 132,
+          "chess_bullet": 11
+        },
+        "games": 11
+      },
+      {
+        "rank": 36,
+        "username": "luckychampion100",
+        "ratingChange": 181,
+        "formats": {
+          "chess_rapid": -3,
+          "chess_blitz": -32,
+          "chess_bullet": 216
         },
         "games": 10
       },
       {
-        "rank": 40,
+        "rank": 37,
         "username": "vokomeesehe",
         "ratingChange": 176,
         "formats": {
@@ -473,29 +440,29 @@
         "games": 0
       },
       {
-        "rank": 41,
-        "username": "dudeism_10",
-        "ratingChange": 176,
+        "rank": 38,
+        "username": "lion_prince-redemption",
+        "ratingChange": 175,
         "formats": {
-          "chess_rapid": 70,
-          "chess_blitz": 15,
-          "chess_bullet": 91
+          "chess_rapid": 84,
+          "chess_blitz": 108,
+          "chess_bullet": -17
         },
-        "games": 4
+        "games": 19
       },
       {
-        "rank": 42,
-        "username": "rahul308g",
-        "ratingChange": 174,
+        "rank": 39,
+        "username": "desert_storm1974",
+        "ratingChange": 175,
         "formats": {
-          "chess_rapid": -80,
-          "chess_blitz": 0,
-          "chess_bullet": 254
+          "chess_rapid": 87,
+          "chess_blitz": 76,
+          "chess_bullet": 12
         },
-        "games": 7
+        "games": 10
       },
       {
-        "rank": 43,
+        "rank": 40,
         "username": "ishwar8504",
         "ratingChange": 174,
         "formats": {
@@ -503,27 +470,60 @@
           "chess_blitz": 15,
           "chess_bullet": 108
         },
-        "games": 2
+        "games": 0
       },
       {
-        "rank": 44,
-        "username": "asjathss",
+        "rank": 41,
+        "username": "myself_dodge",
         "ratingChange": 173,
         "formats": {
           "chess_rapid": 68,
-          "chess_blitz": 185,
-          "chess_bullet": -80
+          "chess_blitz": 15,
+          "chess_bullet": 90
         },
-        "games": 5
+        "games": 20
+      },
+      {
+        "rank": 42,
+        "username": "subhdeepaarya2014",
+        "ratingChange": 172,
+        "formats": {
+          "chess_rapid": 25,
+          "chess_blitz": 119,
+          "chess_bullet": 28
+        },
+        "games": 4
+      },
+      {
+        "rank": 43,
+        "username": "a7michelangelo",
+        "ratingChange": 171,
+        "formats": {
+          "chess_rapid": 89,
+          "chess_blitz": 73,
+          "chess_bullet": 9
+        },
+        "games": 6
+      },
+      {
+        "rank": 44,
+        "username": "berylll_10",
+        "ratingChange": 171,
+        "formats": {
+          "chess_rapid": 37,
+          "chess_blitz": 134,
+          "chess_bullet": 0
+        },
+        "games": 3
       },
       {
         "rank": 45,
-        "username": "a7michelangelo",
-        "ratingChange": 172,
+        "username": "sohistata",
+        "ratingChange": 169,
         "formats": {
-          "chess_rapid": 89,
-          "chess_blitz": 74,
-          "chess_bullet": 9
+          "chess_rapid": 31,
+          "chess_blitz": 126,
+          "chess_bullet": 12
         },
         "games": 1
       },
@@ -536,21 +536,32 @@
           "chess_blitz": 14,
           "chess_bullet": 52
         },
-        "games": 2
+        "games": 4
       },
       {
         "rank": 47,
-        "username": "berylll_10",
+        "username": "godsap",
         "ratingChange": 163,
         "formats": {
-          "chess_rapid": 29,
-          "chess_blitz": 134,
-          "chess_bullet": 0
+          "chess_rapid": 0,
+          "chess_blitz": 0,
+          "chess_bullet": 163
         },
-        "games": 6
+        "games": 2
       },
       {
         "rank": 48,
+        "username": "jokerxharleyxidols",
+        "ratingChange": 162,
+        "formats": {
+          "chess_rapid": 162,
+          "chess_blitz": 0,
+          "chess_bullet": 0
+        },
+        "games": 12
+      },
+      {
+        "rank": 49,
         "username": "solar_witch",
         "ratingChange": 162,
         "formats": {
@@ -561,7 +572,7 @@
         "games": 0
       },
       {
-        "rank": 49,
+        "rank": 50,
         "username": "manuxadrezpro",
         "ratingChange": 161,
         "formats": {
@@ -570,17 +581,6 @@
           "chess_bullet": 45
         },
         "games": 0
-      },
-      {
-        "rank": 50,
-        "username": "witty_moonlight",
-        "ratingChange": 161,
-        "formats": {
-          "chess_rapid": 38,
-          "chess_blitz": 108,
-          "chess_bullet": 15
-        },
-        "games": 5
       }
     ]
   },
@@ -589,37 +589,26 @@
     "methodology": "Automated member score: rating progress 50%, games played 35%, game win rate 15%. Individual team-match participation is not exposed by the public club matches endpoint and is not included.",
     "rows": [
       {
-        "username": "chess_kheloge_kya",
-        "ratingChange": 464,
-        "games": 37,
-        "wins": 21,
-        "losses": 14,
-        "draws": 2,
-        "score": 61.1,
+        "username": "chrissroodrriggance",
+        "ratingChange": 575,
+        "games": 18,
+        "wins": 13,
+        "losses": 5,
+        "draws": 0,
+        "score": 60.9,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 1
       },
       {
-        "username": "michaei-kaiser10bm",
-        "ratingChange": 496,
-        "games": 6,
-        "wins": 3,
-        "losses": 3,
-        "draws": 0,
-        "score": 57.2,
+        "username": "chess_kheloge_kya",
+        "ratingChange": 460,
+        "games": 37,
+        "wins": 19,
+        "losses": 16,
+        "draws": 2,
+        "score": 47.8,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 2
-      },
-      {
-        "username": "chrissroodrriggance",
-        "ratingChange": 511,
-        "games": 5,
-        "wins": 2,
-        "losses": 3,
-        "draws": 0,
-        "score": 57,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 3
       },
       {
         "username": "anurag7906443636",
@@ -628,119 +617,64 @@
         "wins": 0,
         "losses": 0,
         "draws": 0,
-        "score": 48.1,
+        "score": 42.8,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 3
+      },
+      {
+        "username": "thelegendofchessisme",
+        "ratingChange": 375,
+        "games": 41,
+        "wins": 26,
+        "losses": 15,
+        "draws": 0,
+        "score": 42.2,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 4
       },
       {
-        "username": "eyes_blue_so_oceanic",
-        "ratingChange": 366,
-        "games": 6,
-        "wins": 4,
-        "losses": 2,
-        "draws": 0,
-        "score": 47,
+        "username": "maradey",
+        "ratingChange": 0,
+        "games": 19724,
+        "wins": 8947,
+        "losses": 9716,
+        "draws": 1061,
+        "score": 41.8,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 5
       },
       {
-        "username": "vvv_xyz",
-        "ratingChange": 208,
-        "games": 87,
-        "wins": 55,
-        "losses": 30,
+        "username": "18chiku28",
+        "ratingChange": 371,
+        "games": 34,
+        "wins": 19,
+        "losses": 13,
         "draws": 2,
-        "score": 46.8,
+        "score": 40.7,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 6
       },
       {
-        "username": "dr_aeternox",
-        "ratingChange": 51,
-        "games": 180,
-        "wins": 81,
-        "losses": 94,
-        "draws": 5,
-        "score": 46.7,
+        "username": "tucker_the_tilter",
+        "ratingChange": 315,
+        "games": 3,
+        "wins": 2,
+        "losses": 1,
+        "draws": 0,
+        "score": 37.4,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 7
       },
       {
-        "username": "tucker_the_tilter",
-        "ratingChange": 307,
-        "games": 1,
-        "wins": 1,
-        "losses": 0,
-        "draws": 0,
-        "score": 45.2,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 8
-      },
-      {
-        "username": "18chiku28",
-        "ratingChange": 324,
-        "games": 29,
-        "wins": 15,
-        "losses": 11,
-        "draws": 3,
-        "score": 45.1,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 9
-      },
-      {
-        "username": "shevinperer",
-        "ratingChange": 291,
-        "games": 2,
-        "wins": 2,
-        "losses": 0,
-        "draws": 0,
-        "score": 43.9,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 10
-      },
-      {
-        "username": "tsehayedimtsu",
-        "ratingChange": 234,
-        "games": 65,
-        "wins": 35,
-        "losses": 27,
-        "draws": 3,
-        "score": 43.6,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 11
-      },
-      {
-        "username": "rishabh_bajpa1",
-        "ratingChange": 309,
-        "games": 4,
-        "wins": 3,
-        "losses": 1,
-        "draws": 0,
-        "score": 42.3,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 12
-      },
-      {
-        "username": "jazzworld",
-        "ratingChange": 264,
-        "games": 2,
-        "wins": 2,
-        "losses": 0,
-        "draws": 0,
-        "score": 41.2,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 13
-      },
-      {
-        "username": "gmshlokdesai123",
-        "ratingChange": 289,
-        "games": 10,
-        "wins": 7,
+        "username": "bendaouch-abderrahmane",
+        "ratingChange": 320,
+        "games": 8,
+        "wins": 5,
         "losses": 3,
         "draws": 0,
-        "score": 40.7,
+        "score": 37.2,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 14
+        "rank": 8
       },
       {
         "username": "proboiiiiiiiii",
@@ -749,119 +683,218 @@
         "wins": 0,
         "losses": 0,
         "draws": 0,
-        "score": 40.3,
+        "score": 35.8,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 9
+      },
+      {
+        "username": "sgt_claudionor",
+        "ratingChange": 248,
+        "games": 9,
+        "wins": 8,
+        "losses": 1,
+        "draws": 0,
+        "score": 34.9,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 10
+      },
+      {
+        "username": "tushkii02",
+        "ratingChange": 253,
+        "games": 6,
+        "wins": 5,
+        "losses": 1,
+        "draws": 0,
+        "score": 34.5,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 11
+      },
+      {
+        "username": "jazzworld",
+        "ratingChange": 290,
+        "games": 11,
+        "wins": 6,
+        "losses": 4,
+        "draws": 1,
+        "score": 33.4,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 12
+      },
+      {
+        "username": "eyes_blue_so_oceanic",
+        "ratingChange": 356,
+        "games": 4,
+        "wins": 0,
+        "losses": 3,
+        "draws": 1,
+        "score": 31,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 13
+      },
+      {
+        "username": "hiyoulittle",
+        "ratingChange": 254,
+        "games": 28,
+        "wins": 16,
+        "losses": 10,
+        "draws": 2,
+        "score": 30.7,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 14
+      },
+      {
+        "username": "sagar6161011t",
+        "ratingChange": 237,
+        "games": 22,
+        "wins": 14,
+        "losses": 7,
+        "draws": 1,
+        "score": 30.2,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 15
       },
       {
-        "username": "divyansh_181818",
-        "ratingChange": 287,
-        "games": 13,
-        "wins": 8,
-        "losses": 5,
+        "username": "nopro-gaming",
+        "ratingChange": 256,
+        "games": 2,
+        "wins": 1,
+        "losses": 1,
         "draws": 0,
-        "score": 39.8,
+        "score": 29.8,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 16
       },
       {
-        "username": "sanjay-vishakan",
-        "ratingChange": 300,
-        "games": 5,
-        "wins": 3,
-        "losses": 2,
-        "draws": 0,
-        "score": 39.3,
+        "username": "rishabh_bajpa1",
+        "ratingChange": 260,
+        "games": 88,
+        "wins": 40,
+        "losses": 43,
+        "draws": 5,
+        "score": 29.6,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 17
       },
       {
-        "username": "aryan_dandekar",
-        "ratingChange": 252,
-        "games": 7,
+        "username": "sanjay-vishakan",
+        "ratingChange": 259,
+        "games": 13,
         "wins": 6,
-        "losses": 0,
-        "draws": 1,
-        "score": 38.9,
+        "losses": 7,
+        "draws": 0,
+        "score": 29.5,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 18
       },
       {
-        "username": "hiyoulittle",
-        "ratingChange": 231,
-        "games": 18,
-        "wins": 14,
-        "losses": 4,
+        "username": "aryan_dandekar",
+        "ratingChange": 251,
+        "games": 2,
+        "wins": 1,
+        "losses": 1,
         "draws": 0,
-        "score": 37.8,
+        "score": 29.3,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 19
       },
       {
-        "username": "sebastianrocks2018",
-        "ratingChange": 217,
-        "games": 3,
-        "wins": 3,
-        "losses": 0,
-        "draws": 0,
-        "score": 36.8,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 20
-      },
-      {
-        "username": "o_odeboprotim",
-        "ratingChange": 98,
-        "games": 94,
-        "wins": 47,
-        "losses": 46,
-        "draws": 1,
-        "score": 35.4,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 21
-      },
-      {
-        "username": "sagar6161011t",
-        "ratingChange": 177,
+        "username": "godsap",
+        "ratingChange": 163,
         "games": 2,
         "wins": 2,
         "losses": 0,
         "draws": 0,
-        "score": 32.7,
+        "score": 29.2,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 22
+        "rank": 20
       },
       {
-        "username": "jeetbhakat",
-        "ratingChange": 220,
-        "games": 26,
-        "wins": 9,
-        "losses": 13,
-        "draws": 4,
-        "score": 31.8,
+        "username": "lys_gracieux",
+        "ratingChange": 0,
+        "games": 12225,
+        "wins": 5967,
+        "losses": 5837,
+        "draws": 421,
+        "score": 29,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 23
+        "rank": 21
       },
       {
-        "username": "bendaouch-abderrahmane",
-        "ratingChange": 316,
+        "username": "gmshlokdesai123",
+        "ratingChange": 325,
         "games": 0,
         "wins": 0,
         "losses": 0,
         "draws": 0,
-        "score": 30.9,
+        "score": 28.3,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 22
+      },
+      {
+        "username": "clown-9",
+        "ratingChange": 220,
+        "games": 10,
+        "wins": 6,
+        "losses": 3,
+        "draws": 1,
+        "score": 28.1,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 23
+      },
+      {
+        "username": "i_likechezz",
+        "ratingChange": 150,
+        "games": 1,
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "score": 28,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 24
       },
       {
-        "username": "tushkii02",
-        "ratingChange": 223,
-        "games": 12,
-        "wins": 5,
-        "losses": 6,
-        "draws": 1,
-        "score": 30.4,
+        "username": "luckychampion100",
+        "ratingChange": 181,
+        "games": 10,
+        "wins": 8,
+        "losses": 2,
+        "draws": 0,
+        "score": 27.8,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 25
+      },
+      {
+        "username": "asjathss",
+        "ratingChange": 189,
+        "games": 4,
+        "wins": 3,
+        "losses": 1,
+        "draws": 0,
+        "score": 27.7,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 26
+      },
+      {
+        "username": "vvv_xyz",
+        "ratingChange": 220,
+        "games": 140,
+        "wins": 76,
+        "losses": 60,
+        "draws": 4,
+        "score": 27.5,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 27
+      },
+      {
+        "username": "jeetbhakat",
+        "ratingChange": 239,
+        "games": 9,
+        "wins": 4,
+        "losses": 3,
+        "draws": 2,
+        "score": 27.5,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 28
       },
       {
         "username": "gajalakshmii",
@@ -870,163 +903,141 @@
         "wins": 0,
         "losses": 0,
         "draws": 0,
-        "score": 30.3,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 26
-      },
-      {
-        "username": "soham17000",
-        "ratingChange": 189,
-        "games": 16,
-        "wins": 9,
-        "losses": 5,
-        "draws": 2,
-        "score": 30,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 27
-      },
-      {
-        "username": "gm-anshh",
-        "ratingChange": 257,
-        "games": 4,
-        "wins": 1,
-        "losses": 3,
-        "draws": 0,
-        "score": 29.7,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 28
-      },
-      {
-        "username": "dheera_jbhagat",
-        "ratingChange": 142,
-        "games": 2,
-        "wins": 2,
-        "losses": 0,
-        "draws": 0,
-        "score": 29.3,
+        "score": 27,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 29
       },
       {
-        "username": "dudeism_10",
-        "ratingChange": 176,
+        "username": "subhdeepaarya2014",
+        "ratingChange": 172,
         "games": 4,
         "wins": 3,
         "losses": 1,
         "draws": 0,
-        "score": 29.2,
+        "score": 26.2,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 30
       },
       {
-        "username": "i_likechezz",
-        "ratingChange": 142,
-        "games": 1,
-        "wins": 1,
-        "losses": 0,
+        "username": "myself_dodge",
+        "ratingChange": 173,
+        "games": 20,
+        "wins": 14,
+        "losses": 6,
         "draws": 0,
-        "score": 29.1,
+        "score": 25.6,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 31
       },
       {
-        "username": "a1bed-alazez-ghneamat",
-        "ratingChange": 141,
+        "username": "shevinperer",
+        "ratingChange": 293,
         "games": 1,
-        "wins": 1,
+        "wins": 0,
         "losses": 0,
-        "draws": 0,
-        "score": 29,
+        "draws": 1,
+        "score": 25.5,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 32
       },
       {
-        "username": "hardiv_tavreshah11-5-2011",
-        "ratingChange": 202,
-        "games": 12,
-        "wins": 5,
-        "losses": 7,
+        "username": "korean-tempo",
+        "ratingChange": 182,
+        "games": 11,
+        "wins": 7,
+        "losses": 4,
         "draws": 0,
-        "score": 28.3,
+        "score": 25.4,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 33
       },
       {
-        "username": "fischer_incarnated",
-        "ratingChange": 130,
-        "games": 3,
-        "wins": 3,
-        "losses": 0,
-        "draws": 0,
-        "score": 28.3,
+        "username": "dudeism_10",
+        "ratingChange": 199,
+        "games": 26,
+        "wins": 14,
+        "losses": 11,
+        "draws": 1,
+        "score": 25.4,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 34
       },
       {
-        "username": "thelegendofchessisme",
+        "username": "divyansh_181818",
         "ratingChange": 287,
         "games": 0,
         "wins": 0,
         "losses": 0,
         "draws": 0,
-        "score": 28.1,
+        "score": 25,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 35
       },
       {
-        "username": "sandeeplamichhane-nepal",
-        "ratingChange": 123,
-        "games": 27,
-        "wins": 19,
-        "losses": 7,
-        "draws": 1,
-        "score": 27.8,
+        "username": "berylll_10",
+        "ratingChange": 171,
+        "games": 3,
+        "wins": 2,
+        "losses": 1,
+        "draws": 0,
+        "score": 24.9,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 36
       },
       {
-        "username": "hugo-him-daking",
-        "ratingChange": 120,
-        "games": 2,
-        "wins": 2,
-        "losses": 0,
-        "draws": 0,
-        "score": 27.1,
+        "username": "desert_storm1974",
+        "ratingChange": 175,
+        "games": 10,
+        "wins": 6,
+        "losses": 3,
+        "draws": 1,
+        "score": 24.2,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 37
       },
       {
-        "username": "rahul308g",
-        "ratingChange": 174,
-        "games": 7,
-        "wins": 4,
-        "losses": 2,
-        "draws": 1,
-        "score": 27,
+        "username": "dr_aeternox",
+        "ratingChange": 119,
+        "games": 13,
+        "wins": 12,
+        "losses": 1,
+        "draws": 0,
+        "score": 24.2,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 38
       },
       {
-        "username": "sohistata",
-        "ratingChange": 177,
-        "games": 10,
-        "wins": 5,
-        "losses": 5,
-        "draws": 0,
-        "score": 26.8,
+        "username": "jokerxharleyxidols",
+        "ratingChange": 162,
+        "games": 12,
+        "wins": 8,
+        "losses": 3,
+        "draws": 1,
+        "score": 24.1,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 39
       },
       {
-        "username": "nopro-gaming",
-        "ratingChange": 267,
-        "games": 0,
-        "wins": 0,
+        "username": "gamerxsuru",
+        "ratingChange": 100,
+        "games": 2,
+        "wins": 2,
         "losses": 0,
         "draws": 0,
-        "score": 26.1,
+        "score": 23.7,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 40
+      },
+      {
+        "username": "udit_x_penaldo",
+        "ratingChange": 156,
+        "games": 16,
+        "wins": 10,
+        "losses": 6,
+        "draws": 0,
+        "score": 23,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 41
       },
       {
         "username": "andrewsth3goat_3",
@@ -1035,106 +1046,95 @@
         "wins": 0,
         "losses": 0,
         "draws": 0,
-        "score": 25.9,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 41
-      },
-      {
-        "username": "prime_real_madrid",
-        "ratingChange": 108,
-        "games": 13,
-        "wins": 11,
-        "losses": 2,
-        "draws": 0,
-        "score": 25.8,
+        "score": 23,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 42
       },
       {
-        "username": "qtu6",
-        "ratingChange": 126,
-        "games": 21,
-        "wins": 13,
-        "losses": 8,
+        "username": "fredu",
+        "ratingChange": 91,
+        "games": 3,
+        "wins": 3,
+        "losses": 0,
         "draws": 0,
-        "score": 25.7,
+        "score": 22.9,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 43
       },
       {
-        "username": "witty_moonlight",
-        "ratingChange": 161,
-        "games": 5,
+        "username": "a7michelangelo",
+        "ratingChange": 171,
+        "games": 6,
         "wins": 3,
-        "losses": 2,
+        "losses": 3,
         "draws": 0,
-        "score": 25.7,
+        "score": 22.4,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 44
       },
       {
-        "username": "godsap",
-        "ratingChange": 147,
-        "games": 8,
+        "username": "prime_real_madrid",
+        "ratingChange": 132,
+        "games": 7,
         "wins": 5,
-        "losses": 3,
+        "losses": 2,
         "draws": 0,
-        "score": 25.3,
+        "score": 22.2,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 45
       },
       {
-        "username": "jahnavi_yara",
-        "ratingChange": 102,
-        "games": 1,
-        "wins": 1,
-        "losses": 0,
+        "username": "rexsaurs",
+        "ratingChange": 156,
+        "games": 11,
+        "wins": 6,
+        "losses": 5,
         "draws": 0,
-        "score": 25.2,
+        "score": 21.8,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 46
       },
       {
-        "username": "arjun_purkayastha",
-        "ratingChange": -185,
-        "games": 88,
-        "wins": 46,
-        "losses": 41,
-        "draws": 1,
-        "score": 25,
+        "username": "sghirlag",
+        "ratingChange": 164,
+        "games": 4,
+        "wins": 2,
+        "losses": 2,
+        "draws": 0,
+        "score": 21.8,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 47
       },
       {
-        "username": "berylll_10",
-        "ratingChange": 163,
-        "games": 6,
-        "wins": 3,
-        "losses": 2,
-        "draws": 1,
-        "score": 24.6,
+        "username": "capybarun1004",
+        "ratingChange": 78,
+        "games": 4,
+        "wins": 4,
+        "losses": 0,
+        "draws": 0,
+        "score": 21.8,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 48
       },
       {
-        "username": "julianv201",
-        "ratingChange": 93,
-        "games": 2,
-        "wins": 2,
-        "losses": 0,
+        "username": "slipknotdz",
+        "ratingChange": 115,
+        "games": 4,
+        "wins": 3,
+        "losses": 1,
         "draws": 0,
-        "score": 24.5,
+        "score": 21.3,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 49
       },
       {
-        "username": "astrotheoretical_physics",
-        "ratingChange": 70,
-        "games": 47,
-        "wins": 25,
-        "losses": 17,
-        "draws": 5,
-        "score": 24,
+        "username": "gm-anshh",
+        "ratingChange": 241,
+        "games": 2,
+        "wins": 0,
+        "losses": 2,
+        "draws": 0,
+        "score": 21,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 50
       }
@@ -1428,13 +1428,13 @@
   "mostImprovedMember": {
     "rank": 1,
     "username": "chrissroodrriggance",
-    "ratingChange": 511,
+    "ratingChange": 575,
     "formats": {
       "chess_rapid": 217,
       "chess_blitz": 252,
-      "chess_bullet": 42
+      "chess_bullet": 106
     },
-    "games": 5
+    "games": 18
   },
   "notes": {
     "history": "Tracking begins at first successful automation run. New members become eligible after their first successful baseline snapshot.",
